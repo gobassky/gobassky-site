@@ -1,0 +1,22 @@
+/* Recovered header image + static-site tweaks */
+.site-header {
+  background-image: url("wp-content/uploads/2019/09/cropped-DSCF0339.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.site-title a, .site-title a:visited { color: #ffffff; }
+.site-title a:hover { color: rgba(255,255,255,0.85); }
+.site-description { color: #ffffff; }
+.missing-image {
+  display: block;
+  margin: 1em 0;
+  padding: 1.25rem 1rem;
+  background: #f3f3f3;
+  border: 1px dashed #bbb;
+  color: #555;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.missing-image .fname { display: block; font-family: monospace; font-size: 0.8rem; margin-top: 0.35rem; word-break: break-all; }
+.contact-links a { display: inline-block; margin-right: 1rem; }
+.recovery-note { font-size: 0.8rem; color: #777; margin-top: 0.5rem; }
